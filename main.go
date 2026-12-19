@@ -3,6 +3,8 @@
 //	go build && ./the-log            then open http://127.0.0.1:8484
 //	./the-log -addr 127.0.0.1:9000   listen somewhere else
 //
+// To keep it running from login, see the-log.service.
+//
 // It reads and appends to the same JSON Lines file as the-log.sh
 // (THE_LOG_FILE, default ~/the-log.jsonl), one entry per line:
 //

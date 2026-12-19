@@ -1,0 +1,16 @@
+# the-log web UI as a systemd user service, so it's up whenever you are.
+#
+#     go install                                                  # builds ~/go/bin/the-log
+#     systemctl --user enable --now ~/Projects/the-log/the-log.service
+#
+# After changing the code: go install && systemctl --user restart the-log
+
+[Unit]
+Description=the-log web UI (http://127.0.0.1:8484)
+
+[Service]
+ExecStart=%h/go/bin/the-log
+Restart=on-failure
+
+[Install]
+WantedBy=default.target
